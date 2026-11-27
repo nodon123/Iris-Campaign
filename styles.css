@@ -1,0 +1,17 @@
+:root { --ink:#14213d; --accent:#c2410c; --bg:#faf8f5; --muted:#5b6475; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+h1,h2,h3,.brand,.button,nav a,.eyebrow { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.site-header { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.5rem; border-bottom:1px solid #e5e0d8; }
+.brand { font-weight:700; color:var(--ink); text-decoration:none; }
+nav a { margin-left:1.25rem; color:var(--ink); text-decoration:none; font-size:.95rem; }
+nav a:hover { color:var(--accent); }
+section { max-width:60rem; margin:0 auto; padding:3rem 1.5rem; }
+.hero { text-align:center; padding:6rem 1.5rem; }
+.hero h1 { font-size:clamp(2.5rem,7vw,4.5rem); margin:.25rem 0; }
+.eyebrow { text-transform:uppercase; letter-spacing:.12em; color:var(--accent); font-size:.85rem; margin:0; }
+.lead { font-size:1.25rem; color:var(--muted); }
+.button { display:inline-block; background:var(--accent); color:#fff; padding:.8rem 1.6rem; border-radius:6px; text-decoration:none; font-weight:600; }
+.grid { display:grid; gap:1.5rem; grid-template-columns:repeat(auto-fit,minmax(14rem,1fr)); }
+article { background:#fff; border:1px solid #e5e0d8; border-radius:8px; padding:1.25rem; }
+footer { text-align:center; padding:2rem 1.5rem; color:var(--muted); font-size:.85rem; border-top:1px solid #e5e0d8; }
